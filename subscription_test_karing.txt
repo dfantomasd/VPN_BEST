@@ -1,7 +1,8 @@
 mode: "rule"
 proxies:
-  - {"name": "TEST | 5.2 Mbps | igareck-main | 9f2577fa924c", "udp": true, "type": "vless", "server": "kuruish.org", "port": 443, "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581", "network": "tcp", "tls": true, "servername": "kuruish.org", "client-fingerprint": "chrome"}
+  - {"name": "TEST | 7.7 Mbps | igareck-mobile | 389e94ac8aa9", "udp": true, "type": "vless", "server": "static.lormit.digital", "port": 443, "uuid": "9c69546a-e435-4037-bc63-f9e5829a8be3", "network": "tcp", "tls": true, "servername": "static.lormit.digital", "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI", "short-id": "9f07e56cfce2b9a3"}}
+  - {"name": "TEST | 5.4 Mbps | igareck-mobile | ea1ec3279429", "udp": true, "type": "vless", "server": "static.craveo.buzz", "port": 443, "uuid": "9c69546a-e435-4037-bc63-f9e5829a8be3", "network": "tcp", "tls": true, "servername": "static.craveo.buzz", "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "BEjAEAl6JXlv07JdKxakyb25Z2gCfTBTsOG3JQ6L6iA", "short-id": "48a9bac65754a80d"}}
 proxy-groups:
-  - {"name": "TEST", "type": "select", "proxies": ["TEST | 5.2 Mbps | igareck-main | 9f2577fa924c"]}
+  - {"name": "TEST", "type": "select", "proxies": ["TEST | 7.7 Mbps | igareck-mobile | 389e94ac8aa9", "TEST | 5.4 Mbps | igareck-mobile | ea1ec3279429"]}
 rules:
   - "MATCH,TEST"
