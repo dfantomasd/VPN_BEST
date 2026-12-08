@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T09:01:44.091653+00:00",
+  "checked_at": "2026-12-08T02:38:25.869050+00:00",
   "vantage": "GitHub Actions",
   "selection": "two passes; all five Telegram handshakes <=1500ms; complete 1MiB download >=5Mbps; Instagram HTTPS success",
   "scope": "Telegram MTProto req_pq_multi (five DC endpoints), Instagram HTTPS. No authenticated media or calls test.",
@@ -8,19 +8,19 @@
       "source": "igareck-main",
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
       "accepted": 25,
-      "unsupported": 72
+      "unsupported": 291
     },
     {
       "source": "igareck-mobile",
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
-      "accepted": 22,
-      "unsupported": 34
+      "accepted": 1,
+      "unsupported": 110
     },
     {
       "source": "igareck-whitelist",
       "url": "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
       "accepted": 25,
-      "unsupported": 34
+      "unsupported": 41
     },
     {
       "source": "kort0881",
@@ -36,11 +36,141 @@
       "unsupported": 0
     }
   ],
-  "tested": 98,
-  "passed": 17,
+  "tested": 77,
+  "passed": 7,
   "results": [
     {
-      "id": "6961701fb50c",
+      "id": "7b0158e29f33",
+      "sources": [
+        "igareck-main"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "e4ea78307de2",
+      "sources": [
+        "igareck-main",
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "66a195ea2a2e",
+      "sources": [
+        "igareck-main",
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "8dac93f94eb6",
+      "sources": [
+        "igareck-main",
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "09f3bc7468ef",
+      "sources": [
+        "igareck-main"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "69582e316bfc",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "0fab56baf196",
       "sources": [
         "igareck-main"
       ],
@@ -60,49 +190,18 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 122,
-        "149.154.167.51": 251,
-        "149.154.175.100": 112,
-        "149.154.167.91": 237,
-        "91.108.56.130": 434
+        "149.154.175.50": 958,
+        "149.154.167.51": 627,
+        "149.154.175.100": 777,
+        "149.154.167.91": 678,
+        "91.108.56.130": 833
       },
       "telegram_mtproto": true,
-      "speed_mbps": 50.66,
-      "fast": true,
-      "repeat": {
-        "id": "6961701fb50c",
-        "sources": [
-          "igareck-main"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 212,
-          "149.154.167.51": 248,
-          "149.154.175.100": 206,
-          "149.154.167.91": 249,
-          "91.108.56.130": 438
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 50.66,
-        "fast": true
-      }
+      "speed_mbps": 2.63,
+      "fast": false
     },
     {
-      "id": "7d890560fe97",
+      "id": "d6b1c846c606",
       "sources": [
         "igareck-main"
       ],
@@ -122,19 +221,52 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 787,
-        "149.154.167.51": 559,
-        "149.154.175.100": 768,
-        "149.154.167.91": 561,
-        "91.108.56.130": 870
+        "149.154.175.50": 1017,
+        "149.154.167.51": 589,
+        "149.154.175.100": 773,
+        "149.154.167.91": 547,
+        "91.108.56.130": 841
       },
       "telegram_mtproto": true,
-      "speed_mbps": 5.72,
+      "speed_mbps": 2.28,
+      "fast": false
+    },
+    {
+      "id": "1ce936ae847a",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 833,
+        "149.154.167.51": 572,
+        "149.154.175.100": 771,
+        "149.154.167.91": 459,
+        "91.108.56.130": 760
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 5.05,
       "fast": true,
       "repeat": {
-        "id": "7d890560fe97",
+        "id": "1ce936ae847a",
         "sources": [
-          "igareck-main"
+          "igareck-main",
+          "igareck-mobile"
         ],
         "telegram_web": {
           "http": "200",
@@ -152,19 +284,239 @@
           "91.108.56.130": true
         },
         "telegram_ms": {
-          "149.154.175.50": 814,
-          "149.154.167.51": 589,
-          "149.154.175.100": 774,
-          "149.154.167.91": 567,
-          "91.108.56.130": 876
+          "149.154.175.50": 777,
+          "149.154.167.51": 492,
+          "149.154.175.100": 873,
+          "149.154.167.91": 755,
+          "91.108.56.130": 1029
         },
         "telegram_mtproto": true,
-        "speed_mbps": 5.73,
+        "speed_mbps": 5.05,
         "fast": true
       }
     },
     {
-      "id": "f9dab7ad9682",
+      "id": "e8a007c55a6d",
+      "sources": [
+        "igareck-main"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 905,
+        "149.154.167.51": 491,
+        "149.154.175.100": 702,
+        "149.154.167.91": 566,
+        "91.108.56.130": 730
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 4.89,
+      "fast": false
+    },
+    {
+      "id": "c17d9b6f5bce",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 1034,
+        "149.154.167.51": 723,
+        "149.154.175.100": 968,
+        "149.154.167.91": 549,
+        "91.108.56.130": 1086
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 2.57,
+      "fast": false
+    },
+    {
+      "id": "f6e95fee9fb9",
+      "sources": [
+        "igareck-main"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 1384,
+        "149.154.167.51": 837,
+        "149.154.175.100": 771,
+        "149.154.167.91": 757,
+        "91.108.56.130": 1206
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 2.87,
+      "fast": false
+    },
+    {
+      "id": "21d70fbeab14",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "9030d7925a32",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "586020c96bab",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile",
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "748bb99a2466",
+      "sources": [
+        "igareck-main"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": false
+      },
+      "telegram_ms": {
+        "149.154.175.50": 2850,
+        "149.154.167.51": 1791,
+        "149.154.175.100": 2400
+      },
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "2e2e332abde2",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": false
+      },
+      "telegram_ms": {
+        "149.154.175.50": 2834,
+        "149.154.167.51": 1789,
+        "149.154.175.100": 2492,
+        "149.154.167.91": 2718
+      },
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "e4a11ae61752",
       "sources": [
         "igareck-main",
         "igareck-main"
@@ -185,18 +537,18 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 937,
-        "149.154.167.51": 1084,
-        "149.154.175.100": 921,
-        "149.154.167.91": 1080,
-        "91.108.56.130": 719
+        "149.154.175.50": 1038,
+        "149.154.167.51": 1990,
+        "149.154.175.100": 806,
+        "149.154.167.91": 1876,
+        "91.108.56.130": 1013
       },
       "telegram_mtproto": true,
-      "speed_mbps": 4.74,
+      "speed_mbps": 2.84,
       "fast": false
     },
     {
-      "id": "12488090322c",
+      "id": "c3b771aa63fd",
       "sources": [
         "igareck-main"
       ],
@@ -216,186 +568,18 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 895,
-        "149.154.167.51": 652,
-        "149.154.175.100": 903,
-        "149.154.167.91": 739,
-        "91.108.56.130": 962
+        "149.154.175.50": 2148,
+        "149.154.167.51": 563,
+        "149.154.175.100": 823,
+        "149.154.167.91": 885,
+        "91.108.56.130": 849
       },
       "telegram_mtproto": true,
-      "speed_mbps": 4.75,
+      "speed_mbps": 4.63,
       "fast": false
     },
     {
-      "id": "5f1d410569fd",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "06fc97893055",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "d6d9eb8610ca",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "59be25259bdf",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "53e9285d0ba5",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "265945d76baf",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "9344cc0f064b",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "523f09669f55",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "7fcb119bc2fb",
+      "id": "e3622813e4ef",
       "sources": [
         "igareck-main"
       ],
@@ -404,29 +588,8 @@
         "ok": true
       },
       "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "a3692ebec0af",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
+        "http": "200",
+        "ok": true
       },
       "telegram_dcs": {
         "149.154.175.50": true,
@@ -436,19 +599,83 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 840,
-        "149.154.167.51": 677,
-        "149.154.175.100": 863,
-        "149.154.167.91": 622,
-        "91.108.56.130": 947
+        "149.154.175.50": 1009,
+        "149.154.167.51": 947,
+        "149.154.175.100": 777,
+        "149.154.167.91": 619,
+        "91.108.56.130": 1171
       },
       "telegram_mtproto": true,
-      "speed_mbps": 0,
+      "speed_mbps": 5.07,
+      "fast": true,
+      "repeat": {
+        "id": "e3622813e4ef",
+        "sources": [
+          "igareck-main"
+        ],
+        "telegram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "instagram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "telegram_dcs": {
+          "149.154.175.50": true,
+          "149.154.167.51": true,
+          "149.154.175.100": true,
+          "149.154.167.91": true,
+          "91.108.56.130": true
+        },
+        "telegram_ms": {
+          "149.154.175.50": 1624,
+          "149.154.167.51": 996,
+          "149.154.175.100": 852,
+          "149.154.167.91": 1955,
+          "91.108.56.130": 2023
+        },
+        "telegram_mtproto": true,
+        "speed_mbps": 1.78,
+        "fast": false
+      }
+    },
+    {
+      "id": "85dc7df1c69d",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 1204,
+        "149.154.167.51": 613,
+        "149.154.175.100": 1840,
+        "149.154.167.91": 561,
+        "91.108.56.130": 1005
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 5.25,
       "fast": false
     },
     {
-      "id": "1af664244a44",
+      "id": "69bc083f31db",
       "sources": [
+        "igareck-main",
         "igareck-main"
       ],
       "telegram_web": {
@@ -468,269 +695,206 @@
       },
       "telegram_ms": {
         "149.154.175.50": 841,
-        "149.154.167.51": 1285,
-        "149.154.175.100": 816,
-        "149.154.167.91": 1688,
-        "91.108.56.130": 953
+        "149.154.167.51": 694,
+        "149.154.175.100": 881,
+        "149.154.167.91": 514,
+        "91.108.56.130": 789
       },
       "telegram_mtproto": true,
-      "speed_mbps": 5.63,
+      "speed_mbps": 1.37,
       "fast": false
     },
     {
-      "id": "2e5c5eb19e8e",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 2056,
-        "149.154.167.51": 611,
-        "149.154.175.100": 892,
-        "149.154.167.91": 634,
-        "91.108.56.130": 955
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 5.72,
-      "fast": false
-    },
-    {
-      "id": "11f92be946f2",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": false
-      },
-      "telegram_ms": {
-        "149.154.175.50": 1661
-      },
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "83edceeae586",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": false
-      },
-      "telegram_ms": {
-        "149.154.175.50": 1226
-      },
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "9282225292ad",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": false
-      },
-      "telegram_ms": {
-        "149.154.175.50": 2322,
-        "149.154.167.51": 1767
-      },
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "e38109a77635",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "34574904d789",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 744,
-        "149.154.167.51": 902,
-        "149.154.175.100": 761,
-        "149.154.167.91": 892,
-        "91.108.56.130": 1153
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 5.32,
-      "fast": true,
-      "repeat": {
-        "id": "34574904d789",
-        "sources": [
-          "igareck-main"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 709,
-          "149.154.167.51": 909,
-          "149.154.175.100": 715,
-          "149.154.167.91": 887,
-          "91.108.56.130": 1155
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 5.32,
-        "fast": true
-      }
-    },
-    {
-      "id": "22a799e335aa",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 722,
-        "149.154.167.51": 909,
-        "149.154.175.100": 716,
-        "149.154.167.91": 880,
-        "91.108.56.130": 1133
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 5.63,
-      "fast": true,
-      "repeat": {
-        "id": "22a799e335aa",
-        "sources": [
-          "igareck-main"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 734,
-          "149.154.167.51": 895,
-          "149.154.175.100": 715,
-          "149.154.167.91": 875,
-          "91.108.56.130": 1153
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 5.66,
-        "fast": true
-      }
-    },
-    {
-      "id": "3587b21e3b9e",
+      "id": "bb47749cde19",
       "sources": [
         "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 733,
+        "149.154.167.51": 634,
+        "149.154.175.100": 1010,
+        "149.154.167.91": 1509,
+        "91.108.56.130": 822
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 3.85,
+      "fast": false
+    },
+    {
+      "id": "adaf0838b3f4",
+      "sources": [
+        "igareck-main",
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "302",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 841,
+        "149.154.167.51": 947,
+        "149.154.175.100": 859,
+        "149.154.167.91": 917,
+        "91.108.56.130": 1218
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 2.99,
+      "fast": false
+    },
+    {
+      "id": "a26e05d091a3",
+      "sources": [
+        "igareck-main"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "302",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 628,
+        "149.154.167.51": 410,
+        "149.154.175.100": 617,
+        "149.154.167.91": 414,
+        "91.108.56.130": 669
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 7.23,
+      "fast": true,
+      "repeat": {
+        "id": "a26e05d091a3",
+        "sources": [
+          "igareck-main"
+        ],
+        "telegram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "instagram_web": {
+          "http": "302",
+          "ok": true
+        },
+        "telegram_dcs": {
+          "149.154.175.50": true,
+          "149.154.167.51": true,
+          "149.154.175.100": true,
+          "149.154.167.91": true,
+          "91.108.56.130": true
+        },
+        "telegram_ms": {
+          "149.154.175.50": 625,
+          "149.154.167.51": 413,
+          "149.154.175.100": 619,
+          "149.154.167.91": 406,
+          "91.108.56.130": 686
+        },
+        "telegram_mtproto": true,
+        "speed_mbps": 7.25,
+        "fast": true
+      }
+    },
+    {
+      "id": "29caa4aee6e4",
+      "sources": [
+        "igareck-mobile"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
+      },
+      "telegram_ms": {
+        "149.154.175.50": 107,
+        "149.154.167.51": 242,
+        "149.154.175.100": 93,
+        "149.154.167.91": 242,
+        "91.108.56.130": 500
+      },
+      "telegram_mtproto": true,
+      "speed_mbps": 23.43,
+      "fast": true,
+      "repeat": {
+        "id": "29caa4aee6e4",
+        "sources": [
+          "igareck-mobile"
+        ],
+        "telegram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "instagram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "telegram_dcs": {
+          "149.154.175.50": true,
+          "149.154.167.51": true,
+          "149.154.175.100": true,
+          "149.154.167.91": true,
+          "91.108.56.130": true
+        },
+        "telegram_ms": {
+          "149.154.175.50": 99,
+          "149.154.167.51": 223,
+          "149.154.175.100": 88,
+          "149.154.167.91": 231,
+          "91.108.56.130": 507
+        },
+        "telegram_mtproto": true,
+        "speed_mbps": 23.43,
+        "fast": true
+      }
+    },
+    {
+      "id": "b05ea1a61fed",
+      "sources": [
         "igareck-whitelist"
       ],
       "telegram_web": {
@@ -750,1147 +914,9 @@
       "fast": false
     },
     {
-      "id": "46246ccd66a0",
+      "id": "659289afe9c3",
       "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 738,
-        "149.154.167.51": 582,
-        "149.154.175.100": 753,
-        "149.154.167.91": 562,
-        "91.108.56.130": 1362
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "3a6a53e3f227",
-      "sources": [
-        "igareck-main"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 782,
-        "149.154.167.51": 1034,
-        "149.154.175.100": 745,
-        "149.154.167.91": 609,
-        "91.108.56.130": 867
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "daf6d1f73582",
-      "sources": [
-        "igareck-mobile",
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 753,
-        "149.154.167.51": 457,
-        "149.154.175.100": 708,
-        "149.154.167.91": 497,
-        "91.108.56.130": 815
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 3.01,
-      "fast": false
-    },
-    {
-      "id": "1feb4d7ccc6d",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 724,
-        "149.154.167.51": 483,
-        "149.154.175.100": 690,
-        "149.154.167.91": 526,
-        "91.108.56.130": 808
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 5.82,
-      "fast": true,
-      "repeat": {
-        "id": "1feb4d7ccc6d",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 682,
-          "149.154.167.51": 504,
-          "149.154.175.100": 736,
-          "149.154.167.91": 507,
-          "91.108.56.130": 809
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 0.0,
-        "fast": false
-      }
-    },
-    {
-      "id": "203591a8662d",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 566,
-        "149.154.167.51": 375,
-        "149.154.175.100": 605,
-        "149.154.167.91": 404,
-        "91.108.56.130": 681
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.63,
-      "fast": true,
-      "repeat": {
-        "id": "203591a8662d",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 605,
-          "149.154.167.51": 402,
-          "149.154.175.100": 590,
-          "149.154.167.91": 387,
-          "91.108.56.130": 637
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 0.0,
-        "fast": false
-      }
-    },
-    {
-      "id": "e2f59579f5bf",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 562,
-        "149.154.167.51": 404,
-        "149.154.175.100": 545,
-        "149.154.167.91": 369,
-        "91.108.56.130": 678
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 7.02,
-      "fast": true,
-      "repeat": {
-        "id": "e2f59579f5bf",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 591,
-          "149.154.167.51": 402,
-          "149.154.175.100": 584,
-          "149.154.167.91": 404,
-          "91.108.56.130": 672
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 7.05,
-        "fast": true
-      }
-    },
-    {
-      "id": "ca010f867ce3",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 558,
-        "149.154.167.51": 404,
-        "149.154.175.100": 564,
-        "149.154.167.91": 403,
-        "91.108.56.130": 646
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 5.52,
-      "fast": true,
-      "repeat": {
-        "id": "ca010f867ce3",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "302",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": false
-        },
-        "telegram_ms": {
-          "149.154.175.50": 569
-        },
-        "telegram_mtproto": false,
-        "speed_mbps": 0,
-        "fast": false
-      }
-    },
-    {
-      "id": "4485bff35e34",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": false
-      },
-      "telegram_ms": {
-        "149.154.175.50": 537,
-        "149.154.167.51": 413,
-        "149.154.175.100": 530
-      },
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "dbbe47516a64",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 623,
-        "149.154.167.51": 388,
-        "149.154.175.100": 624,
-        "149.154.167.91": 407,
-        "91.108.56.130": 703
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.46,
-      "fast": true,
-      "repeat": {
-        "id": "dbbe47516a64",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 626,
-          "149.154.167.51": 386,
-          "149.154.175.100": 620,
-          "149.154.167.91": 427,
-          "91.108.56.130": 693
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.97,
-        "fast": true
-      }
-    },
-    {
-      "id": "c3f00992cf50",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 659,
-        "149.154.167.51": 440,
-        "149.154.175.100": 690,
-        "149.154.167.91": 462,
-        "91.108.56.130": 752
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.31,
-      "fast": true,
-      "repeat": {
-        "id": "c3f00992cf50",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 657,
-          "149.154.167.51": 462,
-          "149.154.175.100": 654,
-          "149.154.167.91": 439,
-          "91.108.56.130": 771
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.43,
-        "fast": true
-      }
-    },
-    {
-      "id": "0c032623c3ca",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 703,
-        "149.154.167.51": 446,
-        "149.154.175.100": 668,
-        "149.154.167.91": 456,
-        "91.108.56.130": 768
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.34,
-      "fast": true,
-      "repeat": {
-        "id": "0c032623c3ca",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "000",
-          "ok": false
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 674,
-          "149.154.167.51": 465,
-          "149.154.175.100": 681,
-          "149.154.167.91": 465,
-          "91.108.56.130": 763
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.64,
-        "fast": true
-      }
-    },
-    {
-      "id": "9f45e35b60db",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 638,
-        "149.154.167.51": 461,
-        "149.154.175.100": 674,
-        "149.154.167.91": 460,
-        "91.108.56.130": 779
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.16,
-      "fast": true,
-      "repeat": {
-        "id": "9f45e35b60db",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 634,
-          "149.154.167.51": 445,
-          "149.154.175.100": 651,
-          "149.154.167.91": 463,
-          "91.108.56.130": 770
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.16,
-        "fast": true
-      }
-    },
-    {
-      "id": "70865014d547",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 649,
-        "149.154.167.51": 458,
-        "149.154.175.100": 638,
-        "149.154.167.91": 442,
-        "91.108.56.130": 771
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.29,
-      "fast": true,
-      "repeat": {
-        "id": "70865014d547",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 627,
-          "149.154.167.51": 459,
-          "149.154.175.100": 662,
-          "149.154.167.91": 462,
-          "91.108.56.130": 748
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.53,
-        "fast": true
-      }
-    },
-    {
-      "id": "92821347516d",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 673,
-        "149.154.167.51": 455,
-        "149.154.175.100": 679,
-        "149.154.167.91": 454,
-        "91.108.56.130": 790
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.24,
-      "fast": true,
-      "repeat": {
-        "id": "92821347516d",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 671,
-          "149.154.167.51": 455,
-          "149.154.175.100": 673,
-          "149.154.167.91": 467,
-          "91.108.56.130": 754
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.24,
-        "fast": true
-      }
-    },
-    {
-      "id": "46158d75bead",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 678,
-        "149.154.167.51": 442,
-        "149.154.175.100": 675,
-        "149.154.167.91": 462,
-        "91.108.56.130": 780
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.19,
-      "fast": true,
-      "repeat": {
-        "id": "46158d75bead",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 634,
-          "149.154.167.51": 457,
-          "149.154.175.100": 643,
-          "149.154.167.91": 464,
-          "91.108.56.130": 765
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.19,
-        "fast": true
-      }
-    },
-    {
-      "id": "850dc5509ade",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 861,
-        "149.154.167.51": 689,
-        "149.154.175.100": 852,
-        "149.154.167.91": 668,
-        "91.108.56.130": 989
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 5.05,
-      "fast": true,
-      "repeat": {
-        "id": "850dc5509ade",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 782,
-          "149.154.167.51": 727,
-          "149.154.175.100": 807,
-          "149.154.167.91": 729,
-          "91.108.56.130": 1000
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 4.77,
-        "fast": false
-      }
-    },
-    {
-      "id": "23088154ab30",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 640,
-        "149.154.167.51": 465,
-        "149.154.175.100": 637,
-        "149.154.167.91": 470,
-        "91.108.56.130": 736
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.09,
-      "fast": true,
-      "repeat": {
-        "id": "23088154ab30",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "302",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 628,
-          "149.154.167.51": 449,
-          "149.154.175.100": 658,
-          "149.154.167.91": 467,
-          "91.108.56.130": 727
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.32,
-        "fast": true
-      }
-    },
-    {
-      "id": "9e448279c8ad",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 677,
-        "149.154.167.51": 457,
-        "149.154.175.100": 643,
-        "149.154.167.91": 466,
-        "91.108.56.130": 681
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.02,
-      "fast": true,
-      "repeat": {
-        "id": "9e448279c8ad",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 664,
-          "149.154.167.51": 420,
-          "149.154.175.100": 688,
-          "149.154.167.91": 464,
-          "91.108.56.130": 721
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.4,
-        "fast": true
-      }
-    },
-    {
-      "id": "2e003f55999d",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 681,
-        "149.154.167.51": 404,
-        "149.154.175.100": 645,
-        "149.154.167.91": 446,
-        "91.108.56.130": 670
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 3.6,
-      "fast": false
-    },
-    {
-      "id": "3aa551ca16d3",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 670,
-        "149.154.167.51": 468,
-        "149.154.175.100": 662,
-        "149.154.167.91": 442,
-        "91.108.56.130": 720
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.26,
-      "fast": true,
-      "repeat": {
-        "id": "3aa551ca16d3",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 662,
-          "149.154.167.51": 463,
-          "149.154.175.100": 671,
-          "149.154.167.91": 440,
-          "91.108.56.130": 724
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.65,
-        "fast": true
-      }
-    },
-    {
-      "id": "da0648ef5a0a",
-      "sources": [
-        "igareck-mobile"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 660,
-        "149.154.167.51": 423,
-        "149.154.175.100": 666,
-        "149.154.167.91": 430,
-        "91.108.56.130": 725
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 6.08,
-      "fast": true,
-      "repeat": {
-        "id": "da0648ef5a0a",
-        "sources": [
-          "igareck-mobile"
-        ],
-        "telegram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "instagram_web": {
-          "http": "200",
-          "ok": true
-        },
-        "telegram_dcs": {
-          "149.154.175.50": true,
-          "149.154.167.51": true,
-          "149.154.175.100": true,
-          "149.154.167.91": true,
-          "91.108.56.130": true
-        },
-        "telegram_ms": {
-          "149.154.175.50": 671,
-          "149.154.167.51": 429,
-          "149.154.175.100": 668,
-          "149.154.167.91": 428,
-          "91.108.56.130": 722
-        },
-        "telegram_mtproto": true,
-        "speed_mbps": 6.08,
-        "fast": true
-      }
-    },
-    {
-      "id": "9e67c79bceaf",
-      "sources": [
-        "igareck-mobile"
+        "igareck-whitelist"
       ],
       "telegram_web": {
         "http": "000",
@@ -1909,9 +935,9 @@
       "fast": false
     },
     {
-      "id": "87f1b3212664",
+      "id": "a59b7b5ee63c",
       "sources": [
-        "igareck-mobile"
+        "igareck-whitelist"
       ],
       "telegram_web": {
         "http": "000",
@@ -1930,9 +956,9 @@
       "fast": false
     },
     {
-      "id": "74f0e7bd046e",
+      "id": "b99517699dfe",
       "sources": [
-        "igareck-mobile"
+        "igareck-whitelist"
       ],
       "telegram_web": {
         "http": "000",
@@ -1951,7 +977,28 @@
       "fast": false
     },
     {
-      "id": "5e3d6f016813",
+      "id": "9a7b10257d3a",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "864bd455d0bb",
       "sources": [
         "igareck-whitelist"
       ],
@@ -1971,17 +1018,17 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 710,
-        "149.154.167.51": 515,
-        "149.154.175.100": 683,
-        "149.154.167.91": 565,
-        "91.108.56.130": 767
+        "149.154.175.50": 776,
+        "149.154.167.51": 569,
+        "149.154.175.100": 770,
+        "149.154.167.91": 989,
+        "91.108.56.130": 850
       },
       "telegram_mtproto": true,
-      "speed_mbps": 5.9,
+      "speed_mbps": 5.29,
       "fast": true,
       "repeat": {
-        "id": "5e3d6f016813",
+        "id": "864bd455d0bb",
         "sources": [
           "igareck-whitelist"
         ],
@@ -2001,19 +1048,19 @@
           "91.108.56.130": true
         },
         "telegram_ms": {
-          "149.154.175.50": 708,
-          "149.154.167.51": 534,
-          "149.154.175.100": 646,
-          "149.154.167.91": 500,
-          "91.108.56.130": 809
+          "149.154.175.50": 772,
+          "149.154.167.51": 585,
+          "149.154.175.100": 757,
+          "149.154.167.91": 582,
+          "91.108.56.130": 883
         },
         "telegram_mtproto": true,
-        "speed_mbps": 5.9,
+        "speed_mbps": 5.29,
         "fast": true
       }
     },
     {
-      "id": "f14902b959d5",
+      "id": "d8d336ccad24",
       "sources": [
         "igareck-whitelist"
       ],
@@ -2033,18 +1080,49 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 866,
-        "149.154.167.51": 696,
-        "149.154.175.100": 866,
-        "149.154.167.91": 669,
-        "91.108.56.130": 970
+        "149.154.175.50": 792,
+        "149.154.167.51": 680,
+        "149.154.175.100": 764,
+        "149.154.167.91": 582,
+        "91.108.56.130": 854
       },
       "telegram_mtproto": true,
-      "speed_mbps": 4.2,
-      "fast": false
+      "speed_mbps": 5.15,
+      "fast": true,
+      "repeat": {
+        "id": "d8d336ccad24",
+        "sources": [
+          "igareck-whitelist"
+        ],
+        "telegram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "instagram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "telegram_dcs": {
+          "149.154.175.50": true,
+          "149.154.167.51": true,
+          "149.154.175.100": true,
+          "149.154.167.91": true,
+          "91.108.56.130": true
+        },
+        "telegram_ms": {
+          "149.154.175.50": 779,
+          "149.154.167.51": 582,
+          "149.154.175.100": 771,
+          "149.154.167.91": 561,
+          "91.108.56.130": 869
+        },
+        "telegram_mtproto": true,
+        "speed_mbps": 5.4,
+        "fast": true
+      }
     },
     {
-      "id": "52c3251aa3d7",
+      "id": "5fa2a51fcaea",
       "sources": [
         "igareck-whitelist"
       ],
@@ -2065,373 +1143,56 @@
       "fast": false
     },
     {
-      "id": "5967654ee505",
+      "id": "5ab44697762b",
       "sources": [
         "igareck-whitelist"
       ],
       "telegram_web": {
         "http": "000",
         "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "e55e2eb1d6ae",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "3452147e2691",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "e252296d606a",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "58eae5c4a703",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
       },
       "instagram_web": {
         "http": "200",
         "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "ddb0886ade3e",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
       },
       "telegram_dcs": {
         "149.154.175.50": true,
         "149.154.167.51": true,
         "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
+        "149.154.167.91": false
       },
       "telegram_ms": {
-        "149.154.175.50": 936,
-        "149.154.167.51": 927,
-        "149.154.175.100": 921,
-        "149.154.167.91": 843,
-        "91.108.56.130": 1032
+        "149.154.175.50": 1306,
+        "149.154.167.51": 1459,
+        "149.154.175.100": 1609
       },
-      "telegram_mtproto": true,
-      "speed_mbps": 1.78,
-      "fast": false
-    },
-    {
-      "id": "300c952563ae",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
       "telegram_mtproto": false,
       "speed_mbps": 0,
       "fast": false
     },
     {
-      "id": "480d343c5a03",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 828,
-        "149.154.167.51": 609,
-        "149.154.175.100": 849,
-        "149.154.167.91": 615,
-        "91.108.56.130": 893
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 4.93,
-      "fast": false
-    },
-    {
-      "id": "2b6c5c9243dc",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": true,
-        "149.154.167.51": true,
-        "149.154.175.100": true,
-        "149.154.167.91": true,
-        "91.108.56.130": true
-      },
-      "telegram_ms": {
-        "149.154.175.50": 824,
-        "149.154.167.51": 584,
-        "149.154.175.100": 819,
-        "149.154.167.91": 606,
-        "91.108.56.130": 881
-      },
-      "telegram_mtproto": true,
-      "speed_mbps": 4.85,
-      "fast": false
-    },
-    {
-      "id": "d763b8309d40",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "939b79af2ec4",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "8696b880eded",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "099d6375c334",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "22a05a8e791d",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "b0b84a911c36",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "8e45ff08e983",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "2d4ed49721c5",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "instagram_web": {
-        "http": "200",
-        "ok": true
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "b8520f1c042a",
+      "id": "ad8d61a9557b",
       "sources": [
         "igareck-whitelist"
       ],
@@ -2451,18 +1212,261 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 842,
-        "149.154.167.51": 610,
-        "149.154.175.100": 806,
-        "149.154.167.91": 619,
-        "91.108.56.130": 911
+        "149.154.175.50": 1280,
+        "149.154.167.51": 1818,
+        "149.154.175.100": 1306,
+        "149.154.167.91": 1235,
+        "91.108.56.130": 1122
       },
       "telegram_mtproto": true,
-      "speed_mbps": 4.8,
+      "speed_mbps": 0.0,
       "fast": false
     },
     {
-      "id": "ff46bffccfce",
+      "id": "6ef9036fe0e0",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": false
+      },
+      "telegram_ms": {
+        "149.154.175.50": 1317,
+        "149.154.167.51": 1478,
+        "149.154.175.100": 1887
+      },
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "f1c73829c152",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "be4397abb760",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "a7f8a6ce1a31",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "23c456253c71",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "200",
+        "ok": true
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": true,
+        "149.154.167.51": true,
+        "149.154.175.100": false
+      },
+      "telegram_ms": {
+        "149.154.175.50": 1267,
+        "149.154.167.51": 1284
+      },
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "2ae30330b18f",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "cc07a1378e87",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "c616547715c6",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "305539ee474f",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "63eba8733107",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "fca8632e79fa",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
+      "fast": false
+    },
+    {
+      "id": "9ea75f2b58f8",
       "sources": [
         "igareck-whitelist"
       ],
@@ -2482,18 +1486,70 @@
         "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 825,
-        "149.154.167.51": 618,
-        "149.154.175.100": 798,
-        "149.154.167.91": 631,
-        "91.108.56.130": 913
+        "149.154.175.50": 709,
+        "149.154.167.51": 517,
+        "149.154.175.100": 720,
+        "149.154.167.91": 490,
+        "91.108.56.130": 799
       },
       "telegram_mtproto": true,
-      "speed_mbps": 4.94,
+      "speed_mbps": 5.58,
+      "fast": true,
+      "repeat": {
+        "id": "9ea75f2b58f8",
+        "sources": [
+          "igareck-whitelist"
+        ],
+        "telegram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "instagram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "telegram_dcs": {
+          "149.154.175.50": true,
+          "149.154.167.51": true,
+          "149.154.175.100": true,
+          "149.154.167.91": true,
+          "91.108.56.130": true
+        },
+        "telegram_ms": {
+          "149.154.175.50": 700,
+          "149.154.167.51": 535,
+          "149.154.175.100": 725,
+          "149.154.167.91": 509,
+          "91.108.56.130": 780
+        },
+        "telegram_mtproto": true,
+        "speed_mbps": 5.69,
+        "fast": true
+      }
+    },
+    {
+      "id": "783d5f6f49d6",
+      "sources": [
+        "igareck-whitelist"
+      ],
+      "telegram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "instagram_web": {
+        "http": "000",
+        "ok": false
+      },
+      "telegram_dcs": {
+        "149.154.175.50": false
+      },
+      "telegram_ms": {},
+      "telegram_mtproto": false,
+      "speed_mbps": 0,
       "fast": false
     },
     {
-      "id": "67e2f11e32eb",
+      "id": "ca31ccc3977d",
       "sources": [
         "igareck-whitelist"
       ],
@@ -2507,77 +1563,52 @@
       },
       "telegram_dcs": {
         "149.154.175.50": true,
-        "149.154.167.51": false
+        "149.154.167.51": true,
+        "149.154.175.100": true,
+        "149.154.167.91": true,
+        "91.108.56.130": true
       },
       "telegram_ms": {
-        "149.154.175.50": 1537
+        "149.154.175.50": 709,
+        "149.154.167.51": 516,
+        "149.154.175.100": 714,
+        "149.154.167.91": 517,
+        "91.108.56.130": 814
       },
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "df76ba7a5d3a",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "26ebc2723edb",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
-    },
-    {
-      "id": "9652b7325b4c",
-      "sources": [
-        "igareck-whitelist"
-      ],
-      "telegram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "instagram_web": {
-        "http": "000",
-        "ok": false
-      },
-      "telegram_dcs": {
-        "149.154.175.50": false
-      },
-      "telegram_ms": {},
-      "telegram_mtproto": false,
-      "speed_mbps": 0,
-      "fast": false
+      "telegram_mtproto": true,
+      "speed_mbps": 5.57,
+      "fast": true,
+      "repeat": {
+        "id": "ca31ccc3977d",
+        "sources": [
+          "igareck-whitelist"
+        ],
+        "telegram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "instagram_web": {
+          "http": "200",
+          "ok": true
+        },
+        "telegram_dcs": {
+          "149.154.175.50": true,
+          "149.154.167.51": true,
+          "149.154.175.100": true,
+          "149.154.167.91": true,
+          "91.108.56.130": true
+        },
+        "telegram_ms": {
+          "149.154.175.50": 721,
+          "149.154.167.51": 587,
+          "149.154.175.100": 704,
+          "149.154.167.91": 505,
+          "91.108.56.130": 792
+        },
+        "telegram_mtproto": true,
+        "speed_mbps": 5.57,
+        "fast": true
+      }
     },
     {
       "id": "7bfd63360448",
