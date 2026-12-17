@@ -10,13 +10,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "167.17.64.176",
-              "port": 52014,
+              "address": "5.161.16.83",
+              "port": 443,
               "users": [
                 {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                  "id": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
                   "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "flow": ""
                 }
               ]
             }
@@ -26,10 +26,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "safari",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
+            "serverName": "www.oracle.com",
+            "fingerprint": "chrome",
+            "publicKey": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
+            "shortId": "bec997b2f7",
             "spiderX": "/"
           }
         }
@@ -66,7 +66,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.3 Mbps | igareck-main | fe1096beeb27"
+    "remarks": "TEST | 81.3 Mbps | igareck-main | c035785c1bb8"
   },
   {
     "log": {
@@ -79,7 +79,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "186.241.190.7",
+              "address": "38.91.101.135",
               "port": 52014,
               "users": [
                 {
@@ -135,7 +135,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.2 Mbps | igareck-mobile | cabc2f169d3f"
+    "remarks": "TEST | 31.9 Mbps | igareck-main | 3b343c67061a"
   },
   {
     "log": {
@@ -148,11 +148,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "178.130.46.77",
-              "port": 443,
+              "address": "167.17.64.42",
+              "port": 52014,
               "users": [
                 {
-                  "id": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
+                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -164,10 +164,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.netlify.com",
-            "fingerprint": "firefox",
-            "publicKey": "3Z5GjsUKeiLet6VwOQAGtOWJIad-XDEfFXu58HBc6Do",
-            "shortId": "a0965d38b04e",
+            "serverName": "cloudflare.com",
+            "fingerprint": "random",
+            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "shortId": "d4b7e8c1a9f2b3e5",
             "spiderX": "/"
           }
         }
@@ -204,7 +204,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.2 Mbps | igareck-main | d41acfd40380"
+    "remarks": "TEST | 8.8 Mbps | igareck-main | ae5eca406e05"
   },
   {
     "log": {
@@ -217,7 +217,76 @@
         "settings": {
           "vnext": [
             {
-              "address": "167.17.64.176",
+              "address": "167.17.64.42",
+              "port": 52014,
+              "users": [
+                {
+                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "cloudflare.com",
+            "fingerprint": "firefox",
+            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "shortId": "d4b7e8c1a9f2b3e5",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "https://8.8.4.4/dns-query"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "remarks": "TEST | 8.8 Mbps | igareck-main | 4485bff35e34"
+  },
+  {
+    "log": {
+      "loglevel": "none"
+    },
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "167.17.64.42",
               "port": 52014,
               "users": [
                 {
@@ -273,7 +342,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.2 Mbps | igareck-main | 203591a8662d"
+    "remarks": "TEST | 8.7 Mbps | igareck-main | 083c51ec1722"
   },
   {
     "log": {
@@ -286,7 +355,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "167.17.64.176",
+              "address": "87.82.206.16",
               "port": 52014,
               "users": [
                 {
@@ -303,7 +372,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "cloudflare.com",
-            "fingerprint": "random",
+            "fingerprint": "chrome",
             "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
             "shortId": "d4b7e8c1a9f2b3e5",
             "spiderX": "/"
@@ -342,7 +411,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.1 Mbps | igareck-main | f4c90ec9a765"
+    "remarks": "TEST | 8.6 Mbps | igareck-mobile | 8cc8bb3fc196"
   },
   {
     "log": {
@@ -355,7 +424,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "167.17.64.42",
+              "address": "87.86.208.16",
               "port": 52014,
               "users": [
                 {
@@ -372,7 +441,7 @@
           "security": "reality",
           "realitySettings": {
             "serverName": "cloudflare.com",
-            "fingerprint": "safari",
+            "fingerprint": "chrome",
             "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
             "shortId": "d4b7e8c1a9f2b3e5",
             "spiderX": "/"
@@ -411,7 +480,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.1 Mbps | igareck-main | 54a8aa895bfa"
+    "remarks": "TEST | 8.5 Mbps | igareck-mobile | e04348300a8d"
   },
   {
     "log": {
@@ -424,7 +493,76 @@
         "settings": {
           "vnext": [
             {
-              "address": "167.17.64.42",
+              "address": "178.214.125.7",
+              "port": 443,
+              "users": [
+                {
+                  "id": "965e3b0e-c670-490a-a678-a5f94bb6c905",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "7k2mx9qvwp.mail.ru",
+            "fingerprint": "firefox",
+            "publicKey": "ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY",
+            "shortId": "6172ba9cffe9c22f",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "https://8.8.4.4/dns-query"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "remarks": "TEST | 7.5 Mbps | igareck-main | 64bbd3a77711"
+  },
+  {
+    "log": {
+      "loglevel": "none"
+    },
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "62.93.166.168",
               "port": 52014,
               "users": [
                 {
@@ -480,7 +618,7 @@
         }
       }
     ],
-    "remarks": "TEST | 9.1 Mbps | igareck-main | 4e4461234548"
+    "remarks": "TEST | 7.3 Mbps | igareck-mobile | 230df18a3566"
   },
   {
     "log": {
@@ -493,289 +631,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.99.189.133",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 9.1 Mbps | igareck-main | 2f603ec70b5f"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "167.17.64.42",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 8.9 Mbps | igareck-main | 083c51ec1722"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "158.173.197.7",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "chrome",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 8.6 Mbps | igareck-mobile | ecc93f496522"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "62.93.166.155",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "ios",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 7.5 Mbps | igareck-mobile | 9f45e35b60db"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "189.74.116.68",
+              "address": "c53d64t.fi17.mirabelt.icu",
               "port": 443,
               "users": [
                 {
-                  "id": "9b697407-da6d-4073-bddc-39f86aab4f42",
+                  "id": "cd4d6821-8096-4f63-b853-9e587d72dadc",
                   "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "flow": ""
                 }
               ]
             }
@@ -785,10 +647,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "api.sosnowybrzeg.top",
+            "serverName": "c53d64t.fi17.mirabelt.icu",
             "fingerprint": "firefox",
-            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-            "shortId": "a8",
+            "publicKey": "LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY",
+            "shortId": "af4f3fb56565d3cd",
             "spiderX": "/"
           }
         }
@@ -825,145 +687,7 @@
         }
       }
     ],
-    "remarks": "TEST | 7.5 Mbps | igareck-whitelist | f30f0534d34a"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "167.17.64.176",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "edge",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 6.4 Mbps | igareck-main | e2f59579f5bf"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "167.17.64.42",
-              "port": 52014,
-              "users": [
-                {
-                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "cloudflare.com",
-            "fingerprint": "random",
-            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-            "shortId": "d4b7e8c1a9f2b3e5",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 6.4 Mbps | igareck-main | ae5eca406e05"
+    "remarks": "TEST | 5.9 Mbps | igareck-main | 1aacf8502905"
   },
   {
     "log": {
@@ -1032,75 +756,6 @@
         }
       }
     ],
-    "remarks": "TEST | 5.5 Mbps | igareck-whitelist | 8b086a64eee3"
-  },
-  {
-    "log": {
-      "loglevel": "none"
-    },
-    "outbounds": [
-      {
-        "tag": "proxy",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "91.132.190.191",
-              "port": 443,
-              "users": [
-                {
-                  "id": "86fc90d5-67de-46cb-b1b9-c98067c80df9",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.wildberries.ru",
-            "fingerprint": "firefox",
-            "publicKey": "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs",
-            "shortId": "793396d68d218397",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      }
-    ],
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy"
-        }
-      ]
-    },
-    "dns": {
-      "servers": [
-        "https://8.8.8.8/dns-query",
-        "https://8.8.4.4/dns-query"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        }
-      }
-    ],
-    "remarks": "TEST | 5.3 Mbps | igareck-whitelist | 588757096eba"
+    "remarks": "TEST | 5.6 Mbps | igareck-whitelist | 8b086a64eee3"
   }
 ]
