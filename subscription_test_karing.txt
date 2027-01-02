@@ -1,8 +1,10 @@
 mode: "rule"
 proxies:
-  - {"name": "TEST | 16.6 Mbps | igareck-mobile | ccf9e8773e66", "udp": true, "type": "vless", "server": "98.84.160.241", "port": 52784, "uuid": "04fa7947-c1e9-4739-898b-1c5236851277", "network": "tcp", "tls": true, "servername": "wwwqa.microsoft.com", "client-fingerprint": "chrome", "reality-opts": {"public-key": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8", "short-id": "972f"}}
-  - {"name": "TEST | 15.2 Mbps | igareck-main | d759d15964ab", "udp": true, "type": "vless", "server": "3.235.159.206", "port": 52784, "uuid": "04fa7947-c1e9-4739-898b-1c5236851277", "network": "tcp", "tls": true, "servername": "wwwqa.microsoft.com", "client-fingerprint": "chrome", "reality-opts": {"public-key": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8", "short-id": "972f"}}
+  - {"name": "TEST | 9.0 Mbps | igareck-main | b338904bedf5", "udp": true, "type": "vless", "server": "217.60.187.14", "port": 443, "uuid": "fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3", "network": "tcp", "tls": true, "servername": "ger.milas.click", "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0", "short-id": "4fa44664f6a566d3"}}
+  - {"name": "TEST | 8.8 Mbps | igareck-main | a8e0be1b9e29", "udp": true, "type": "vless", "server": "153.70.230.18", "port": 443, "uuid": "ad2a3c5f-689a-437a-beae-768e96757c3f", "network": "tcp", "tls": true, "servername": "media11139cff.juivert.ir", "client-fingerprint": "firefox"}
+  - {"name": "TEST | 8.6 Mbps | igareck-main | ad6df2f62e01", "udp": true, "type": "vless", "server": "153.70.230.18", "port": 4433, "uuid": "610e8f09-898e-4c97-9751-e36a5617988e", "network": "tcp", "tls": true, "servername": "media11139cff.juivert.ir", "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "reality-opts": {"public-key": "OtEa6-ZalxucIadAE-t3oClLdRS-pIxSCGDsYpPWjS4", "short-id": "322ee1a4154b5187"}}
+  - {"name": "TEST | 7.8 Mbps | igareck-main | 61a3ced1d901", "udp": true, "type": "vless", "server": "82.41.188.101", "port": 443, "uuid": "027b0ae1-7a98-45ef-9ebb-f449d48baa1f", "network": "tcp", "tls": true, "servername": "6d92a0t.de27.quorral.top", "client-fingerprint": "firefox", "reality-opts": {"public-key": "suhSVR3hxVXQ3gXOyNcrO00SuzSp7iQwqbfB4mriZUI", "short-id": "a2676c52e73fd4d3"}}
 proxy-groups:
-  - {"name": "TEST", "type": "select", "proxies": ["TEST | 16.6 Mbps | igareck-mobile | ccf9e8773e66", "TEST | 15.2 Mbps | igareck-main | d759d15964ab"]}
+  - {"name": "TEST", "type": "select", "proxies": ["TEST | 9.0 Mbps | igareck-main | b338904bedf5", "TEST | 8.8 Mbps | igareck-main | a8e0be1b9e29", "TEST | 8.6 Mbps | igareck-main | ad6df2f62e01", "TEST | 7.8 Mbps | igareck-main | 61a3ced1d901"]}
 rules:
   - "MATCH,TEST"

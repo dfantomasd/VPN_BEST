@@ -10,13 +10,13 @@
         "settings": {
           "vnext": [
             {
-              "address": "98.84.160.241",
-              "port": 52784,
+              "address": "217.60.187.14",
+              "port": 443,
               "users": [
                 {
-                  "id": "04fa7947-c1e9-4739-898b-1c5236851277",
+                  "id": "fbc1ecbf-bebf-4c7e-aca4-e49eb9979be3",
                   "encryption": "none",
-                  "flow": ""
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
@@ -26,11 +26,11 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "wwwqa.microsoft.com",
-            "fingerprint": "chrome",
-            "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
-            "shortId": "972f",
-            "spiderX": "/77d2e1a54494893"
+            "serverName": "ger.milas.click",
+            "fingerprint": "firefox",
+            "publicKey": "pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0",
+            "shortId": "4fa44664f6a566d3",
+            "spiderX": "/"
           }
         }
       },
@@ -66,7 +66,7 @@
         }
       }
     ],
-    "remarks": "TEST | 16.6 Mbps | igareck-mobile | ccf9e8773e66"
+    "remarks": "TEST | 9.0 Mbps | igareck-main | b338904bedf5"
   },
   {
     "log": {
@@ -79,11 +79,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "3.235.159.206",
-              "port": 52784,
+              "address": "153.70.230.18",
+              "port": 443,
               "users": [
                 {
-                  "id": "04fa7947-c1e9-4739-898b-1c5236851277",
+                  "id": "ad2a3c5f-689a-437a-beae-768e96757c3f",
                   "encryption": "none",
                   "flow": ""
                 }
@@ -93,13 +93,10 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "wwwqa.microsoft.com",
-            "fingerprint": "chrome",
-            "publicKey": "TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8",
-            "shortId": "972f",
-            "spiderX": "/77d2e1a54494893"
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "media11139cff.juivert.ir",
+            "fingerprint": "firefox"
           }
         }
       },
@@ -135,6 +132,144 @@
         }
       }
     ],
-    "remarks": "TEST | 15.2 Mbps | igareck-main | d759d15964ab"
+    "remarks": "TEST | 8.8 Mbps | igareck-main | a8e0be1b9e29"
+  },
+  {
+    "log": {
+      "loglevel": "none"
+    },
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "153.70.230.18",
+              "port": 4433,
+              "users": [
+                {
+                  "id": "610e8f09-898e-4c97-9751-e36a5617988e",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "media11139cff.juivert.ir",
+            "fingerprint": "firefox",
+            "publicKey": "OtEa6-ZalxucIadAE-t3oClLdRS-pIxSCGDsYpPWjS4",
+            "shortId": "322ee1a4154b5187",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "https://8.8.4.4/dns-query"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "remarks": "TEST | 8.6 Mbps | igareck-main | ad6df2f62e01"
+  },
+  {
+    "log": {
+      "loglevel": "none"
+    },
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "82.41.188.101",
+              "port": 443,
+              "users": [
+                {
+                  "id": "027b0ae1-7a98-45ef-9ebb-f449d48baa1f",
+                  "encryption": "none",
+                  "flow": ""
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "6d92a0t.de27.quorral.top",
+            "fingerprint": "firefox",
+            "publicKey": "suhSVR3hxVXQ3gXOyNcrO00SuzSp7iQwqbfB4mriZUI",
+            "shortId": "a2676c52e73fd4d3",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    },
+    "dns": {
+      "servers": [
+        "https://8.8.8.8/dns-query",
+        "https://8.8.4.4/dns-query"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "remarks": "TEST | 7.8 Mbps | igareck-main | 61a3ced1d901"
   }
 ]
